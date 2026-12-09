@@ -1,8 +1,6 @@
-# CS202 Project: jalmp - just a little music player
+# jalmp - just a little music player
 
 ![jalmp screenshot](assets/screenshot.png)
-
-Author: 22125113 - Nguyen Quang Truong
 
 This project is a music player that can stream music from a server. It is inspired by Windows Media Player version 11/12. The project is written in C++, uses Qt framework for GUI and [jalsock](https://github.com/jaltext/jalsock/tree/devel-jalmp) (my C++ wrapper for the C POSIX socket API) for networking.
 
